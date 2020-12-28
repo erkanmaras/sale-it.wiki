@@ -1,1 +1,3 @@
-Welcome to the sale-it wiki!
+# Wiki main page title
+
+Wiki main page content
